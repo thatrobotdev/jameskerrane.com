@@ -34,7 +34,7 @@ jobs:
         # https://github.com/ruby/setup-ruby/releases/tag/v1.177.0
         uses: ruby/setup-ruby@7dc18ff0ca6e3630d3f29d2a85ebf6cc27ae9d6c
         with:
-          ruby-version: '3.2.0'
+          ruby-version: '3.2.11'
           bundler-cache: true # runs 'bundle install' and caches installed gems automatically
           
       - name: Configure Pages
